@@ -1,4 +1,4 @@
-**Problem: You want to re-mix a bunch of bed files lumped into a single directory with RECAP.** 
+**Problem: You want to re-mix a bunch of bed files lumped into a single directory with RECAP.**   
 **Solution:**
 
 Create a table (table.txt) of matching treatment and control bed files and save it somewhere, like the directory containing the bed files to be re-mixed. 
