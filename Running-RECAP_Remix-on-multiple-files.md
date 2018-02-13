@@ -23,4 +23,4 @@ Run RECAP_Re-Mix.sh with the saved table entries:
 >       bash ~/ChIP-Seq/RECAP_Re-Mix.sh -i ~/ChIP-Seq/files/$treatmentFile -c controlFile -o ~/ChIP-Seq/files/ -m unequal -b 1  
 > done  
 
-
+If you're using a compute cluster and want to remix many datasets in parallel, remove the for loop. Replace the loop counter '$i' with the array job variable. 
